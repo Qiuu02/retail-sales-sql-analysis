@@ -59,11 +59,6 @@ retail-sales-sql-analysis/
 │   └── processed/
 │       └── retail_sales_cleaned.csv
 │
-├── docs/
-│   ├── business_questions.pdf
-│   ├── data_pipeline.png
-│   └── project_overview.png
-│
 ├── notebooks/
 │   └── retail_sales_analysis.ipynb
 │
